@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import buttonImage from "../src/assets/aeroxiq.png";
+import { Zap, Clipboard, Plane, ClipboardList, FileText } from "lucide-react";
 
 export default function Home() {
     return (
@@ -33,7 +34,8 @@ export default function Home() {
                     group-hover:opacity-100 transition" />
 
                         <div className="relative z-10 flex flex-col items-center">
-                            <div className="text-5xl mb-6">🛩️</div>
+                             <Plane className="text-indigo-400 w-14 h-14 mb-6" />
+                            {/* <div className="text-5xl mb-6">🛩️</div> */}
                             <h3 className="text-2xl font-semibold text-white mb-2">
                                 AOG System
                             </h3>
@@ -41,7 +43,7 @@ export default function Home() {
                                 Manage Aircraft on Ground events with real-time tracking and fast response.
                             </p>
 
-                            <span className="inline-flex items-center text-sky-400 font-medium">
+                            <span className="inline-flex items-center text-indigo-400 font-medium">
                                 Enter system →
                             </span>
                         </div>
@@ -61,7 +63,8 @@ export default function Home() {
                     group-hover:opacity-100 transition" />
 
                         <div className="relative z-10 flex flex-col items-center">
-                            <div className="text-5xl mb-6">📄</div>
+                             <FileText className="text-indigo-400 w-14 h-14 mb-6" />
+                            {/* <div className="text-5xl mb-6">📄</div> */}
                             <h3 className="text-2xl font-semibold text-white mb-2">
                                 RFQS System
                             </h3>
